@@ -1,18 +1,12 @@
--- Startup apps and services.
--- JaKooLit scripts are kept temporarily so the existing desktop behavior remains available.
-
 local hl = hl
 
 local home = os.getenv("HOME") or ""
 local scriptsDir = home .. "/.config/hypr/scripts"
 local UserScripts = home .. "/.config/hypr/UserScripts"
-local wallDIR = home .. "/Pictures/wallpapers"
-local SwwwRandom = UserScripts .. "/WallpaperAutoChange.sh"
 
 hl.on("hyprland.start", function()
   -- Wallpaper daemon.
   hl.exec_cmd("awww-daemon --format xrgb")
-  -- hl.exec_cmd(SwwwRandom .. " " .. wallDIR)
 
   -- Session environment.
   hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")

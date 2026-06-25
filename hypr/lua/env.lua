@@ -1,6 +1,3 @@
--- Environment variables for this machine.
--- JaKooLit NVIDIA variables are intentionally omitted; this host uses AMD/Radeon.
-
 local hl = hl
 
 hl.env("GDK_BACKEND", "wayland,x11,*")
