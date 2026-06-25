@@ -12,7 +12,7 @@ hl.config({
     repeat_rate = 50,
     repeat_delay = 300,
 
-    sensitivity = -1.5,
+    sensitivity = -0.8,
     numlock_by_default = true,
     left_handed = false,
     follow_mouse = 1,
