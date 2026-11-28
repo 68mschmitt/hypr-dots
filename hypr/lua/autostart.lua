@@ -5,6 +5,9 @@ local scriptsDir = home .. "/.config/hypr/scripts"
 local UserScripts = home .. "/.config/hypr/UserScripts"
 
 hl.on("hyprland.start", function()
+  -- Use the 4K display for X11/Proton games' resolution lists.
+  hl.exec_cmd("xrandr --output DP-1 --primary")
+
   -- Wallpaper daemon.
   hl.exec_cmd("awww-daemon --format xrgb")
 

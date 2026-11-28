@@ -14,6 +14,7 @@ hl.monitor({
   mode = "2560x1440@144.0",
   position = "3840x720",
   scale = 0.9999999999999997,
+  transform = 0,
 })
 
 return true
